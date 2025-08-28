@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: service-b
+  namespace: gke-micro
+spec:
+  type: ClusterIP
+  selector:
+    app: service-b
+  ports:
+  - port: 8081
+    targetPort: 8081
